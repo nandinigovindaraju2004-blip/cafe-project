@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anapurna Cafe - Customer Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+            padding: 2rem;
+        }
+        #profile {
+            width: 100%;
+            max-width: 600px;
+            background: linear-gradient(135deg, #FFF0F5 0%, #E0E6FF 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+            border: 2px solid #DA70D6;
+        }
+        .profile-group {
+            margin-bottom: 1.5rem;
+        }
+        .profile-group label {
+            display: block;
+            font-weight: bold;
+            color: #4B0082;
+            margin-bottom: 0.5rem;
+        }
+        .profile-group input,
+        .profile-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border-radius: 15px;
+            border: 2px solid #D8BFD8;
+            background: rgba(255,255,255,0.9);
+            font-size: 1rem;
+            color: #333;
+            outline: none;
+            transition: all 0.25s ease;
+        }
+        .profile-group input:focus,
+        .profile-group textarea:focus {
+            border-color: #8A2BE2;
+            box-shadow: 0 0 10px rgba(138,43,226,0.2);
+        }
+        .profile-info {
+            background: rgba(255,255,255,0.8);
+            padding: 1rem 1.2rem;
+            border-radius: 15px;
+            border: 1px solid #9370DB;
+            margin-bottom: 1.5rem;
+        }
+        .profile-info p {
+            margin: 0.4rem 0;
+            color: #333;
+        }
+        .profile-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .profile-buttons button {
+            padding: 1rem 1.8rem;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .confirm-btn {
+            background: linear-gradient(90deg, #C71585 0%, #FF1493 50%, #DA70D6 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(199, 21, 133, 0.6);
+        }
+        .confirm-btn:hover {
+            transform: translateY(-2px);
+        }
+        .back-btn {
+            background: linear-gradient(135deg, #00ff7f 0%, #32cd32 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 255, 127, 0.3);
+        }
+        .back-btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Anapurna Cafe - Delivery Details</h1>
+    </header>
+    <main>
+        <section id="profile">
+            <div class="profile-info">
+                <p><strong>Order flow:</strong> Enter your name, delivery address, and phone number to see your final bill.</p>
+                <p><strong>Payment:</strong> <span id="selectedPaymentDisplay">Cash on Delivery</span></p>
+            </div>
+            <div class="profile-group">
+                <label for="customerName">Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+            </div>
+            <div class="profile-group">
+                <label for="customerAddress">Address</label>
+                <textarea id="customerAddress" rows="4" placeholder="Enter your delivery address" required></textarea>
+            </div>
+            <div class="profile-group">
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
+            </div>
+            <div class="profile-buttons">
+                <button class="confirm-btn" onclick="confirmDetails()">Confirm & View Final Bill</button>
+                <button class="back-btn" onclick="goBackToCart()">Back to Cart</button>
+            </div>
+        </section>
+    </main>
+    <script src="profile.js"></script>
+</body>
+</html>

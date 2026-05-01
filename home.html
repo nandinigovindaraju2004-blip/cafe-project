@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anapurna Cafe - Welcome</title>
+    <style>
+        body {
+            font-family: 'Century Gothic', 'Trebuchet MS', 'Arial Black', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #FF69B4 0%, #8A2BE2 50%, #4169E1 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #FFFFFF;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-width: 600px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 4px 4px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255, 255, 255, 0.5);
+            color: hsla(0, 0%, 100%, 0.759);
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            color: #ffdecd;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        button {
+            background: linear-gradient(90deg, #C71585 0%, #FF1493 50%, #DA70D6 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(199, 21, 133, 0.6);
+            font-family: 'Century Gothic', 'Trebuchet MS', 'Arial Black', sans-serif;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgba(255, 255, 255, 0.8);
+            letter-spacing: 1px;
+        }
+
+        button:hover {
+            background: linear-gradient(90deg, #DA70D6 0%, #C71585 50%, #FF1493 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(199, 21, 133, 0.8);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 15px rgba(255, 255, 255, 1);
+        }
+
+        .logo img {
+            width: 190px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 22px;
+            border: 3px solid rgb(255, 255, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+         <img src="C:\Users\Nandini G\OneDrive\Pictures\Screenshots\image.jpg" alt="Anapura">
+        </div>
+        <h1>Welcome to Anapurna Cafe</h1>
+        <p>Experience the finest blend of flavors from around the world. Indulge in our exquisite menu featuring delicious dishes crafted with love and passion.</p>
+        <button onclick="goToMenu()">Explore Our Menu</button>
+    </div>
+    <script>
+        function goToMenu() {
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

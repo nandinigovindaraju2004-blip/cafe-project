@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anapurna Cafe - Your Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+            padding: 2rem;
+            gap: 2rem;
+        }
+        
+        #cart {
+            width: 100%;
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Anapurna Cafe - Your Cart</h1>
+    </header>
+    <main>
+        <section id="cart">
+            <h2>Items in Cart</h2>
+            <ul id="cart-items"></ul>
+            <div style="background: linear-gradient(135deg, #FFE4E1 0%, #FFB6D9 100%); padding: 1.5rem; border-radius: 10px; margin: 1.5rem 0; border: 2px solid #DA70D6; box-shadow: 0 4px 12px rgba(218, 112, 214, 0.3);">
+                <h3 style="color: #8A2BE2; margin: 0 0 0.5rem 0; font-size: 1.2rem;">TOTAL BILL</h3>
+                <p style="font-size: 1.8rem; font-weight: bold; color: #C71585; margin: 0; text-shadow: 1px 1px 2px rgba(0,0,0,0.2);">₹ <span id="total">0.00</span></p>
+            </div>
+            <div style="background: linear-gradient(135deg, #E0E6FF 0%, #D0D4FF 100%); padding: 1.5rem; border-radius: 10px; margin: 1.5rem 0; border: 2px solid #4169E1; box-shadow: 0 4px 12px rgba(65, 105, 225, 0.3);">
+                <h3 style="color: #00008B; margin: 0 0 1rem 0; font-size: 1.2rem;">Payment Method</h3>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <button onclick="selectPayment('cash')" id="cashBtn" style="background: linear-gradient(135deg, #90EE90 0%, #32CD32 100%); color: white; border: 2px solid #228B22; padding: 0.75rem 1.5rem; font-size: 1rem; border-radius: 20px; cursor: pointer; font-weight: bold; box-shadow: 0 2px 8px rgba(0, 255, 127, 0.4); transition: all 0.3s ease;">
+                        🚚 Cash on Delivery
+                    </button>
+                    <button onclick="selectPayment('upi')" id="upiBtn" style="background: #E0E0E0; color: #333; border: 2px solid #999; width: 4rem; height: 4rem; padding: 0; font-size: 1.5rem; border-radius: 50%; cursor: pointer; font-weight: bold; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); transition: all 0.3s ease; display: flex; align-items: center; justify-content: center;">
+                        📱
+                    </button>
+                </div>
+                <p id="paymentDisplay" style="text-align: center; font-weight: bold; color: #00008B; margin: 1rem 0 0 0; font-size: 1.1rem;">Selected: 🚚 Cash on Delivery</p>
+            </div>
+            <button onclick="placeOrder()" style="background: linear-gradient(90deg, #C71585 0%, #FF1493 50%, #DA70D6 100%); color: white; border: none; padding: 1rem 2rem; font-size: 1.1rem; border-radius: 25px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 15px rgba(199, 21, 133, 0.6); transition: all 0.3s ease;">Place Order</button>
+            <br><br>
+            <button onclick="goBack()" style="background: linear-gradient(135deg, #00ff7f 0%, #32cd32 100%); color: white; border: none; padding: 1rem 2rem; font-size: 1.1rem; border-radius: 25px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 15px rgba(0, 255, 127, 0.3); transition: all 0.3s ease;">Back to Menu</button>
+        </section>
+    </main>
+    <script src="cart.js"></script>
+</body>
+</html>
